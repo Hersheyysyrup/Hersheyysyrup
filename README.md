@@ -107,9 +107,9 @@ Hybrid machine learning approach to detecting network intrusions on the CICIDS20
 
 ```text
 🌞 Morning                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-🌆 Daytime                68 commits          █████████░░░░░░░░░░░░░░░░   34.69 % 
-🌃 Evening                98 commits          ████████████░░░░░░░░░░░░░   50.00 % 
-🌙 Night                  30 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
+🌆 Daytime                68 commits          █████████░░░░░░░░░░░░░░░░   34.52 % 
+🌃 Evening                98 commits          ████████████░░░░░░░░░░░░░   49.75 % 
+🌙 Night                  31 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
 ```
 
 
