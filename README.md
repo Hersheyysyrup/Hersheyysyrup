@@ -101,15 +101,15 @@ Hybrid machine learning approach to detecting network intrusions on the CICIDS20
 <br clear="left"/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7%20hrs%203%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-8%20hrs%2029%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-🌆 Daytime                68 commits          ████████░░░░░░░░░░░░░░░░░   33.01 % 
-🌃 Evening                98 commits          ████████████░░░░░░░░░░░░░   47.57 % 
-🌙 Night                  40 commits          █████░░░░░░░░░░░░░░░░░░░░   19.42 % 
+🌆 Daytime                68 commits          ████████░░░░░░░░░░░░░░░░░   32.69 % 
+🌃 Evening                99 commits          ████████████░░░░░░░░░░░░░   47.60 % 
+🌙 Night                  41 commits          █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
 ```
 
 
